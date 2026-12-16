@@ -1356,6 +1356,17 @@ p, li, a, h1, h2, h3, h4, h5 {
 .footer-bottom a { color: rgba(255,255,255,.6); }
 .footer-bottom a:hover { color: var(--color-accent); }
 
+.footer-sister {
+  margin: 0;
+  padding: 1rem 0 0;
+  border-top: 1px solid rgba(255,255,255,.08);
+  text-align: center;
+  font-size: 0.82rem;
+  color: rgba(255,255,255,.6);
+}
+.footer-sister a { color: var(--color-accent); text-decoration: underline; }
+.footer-sister a:hover { color: var(--color-white); }
+
 .footer-built-by {
   padding: 0.75rem 0 0.5rem;
   text-align: center;
